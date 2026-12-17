@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pov-channel-shares-cn114127771.vercel.app/sitemap.xml
