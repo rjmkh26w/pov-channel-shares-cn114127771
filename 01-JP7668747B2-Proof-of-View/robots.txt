@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rjmarkproofofviewjapan.com/sitemap.xml

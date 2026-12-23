@@ -1,0 +1,22 @@
+# Proof of View: Eurasian patent EA 047944 B1, by Robert James Mark Hain (RJ Mark)
+
+> EA 047944 B1 is a Eurasian patent for Proof of View applied to NFTs, which are unique digital tokens recorded on a blockchain. Robert James Mark Hain is its only named inventor, and the Eurasian Patent Office granted it on 30 September 2024.
+
+The link stored with an NFT often stops working over time. RJ Mark’s invention stores a hash of the content with the token, so that whatever the link shows later can be compared with the original.
+
+## Key facts
+- Title: System and method for Proof of Viewing through block chain
+- Number: EA 047944 B1
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Granted on 30 September 2024, Eurasian Patent Office
+
+## Pages
+- [What is Eurasian patent EA 047944 B1?](https://rjmarkhainnfteurasia.com/): plain-English explanation
+- [How it works](https://rjmarkhainnfteurasia.com/#how): the four steps
+- [Questions and answers](https://rjmarkhainnfteurasia.com/#faq): ten short answers
+- [About the inventor](https://rjmarkhainnfteurasia.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/ea047944b1/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/EA047944B1/en)

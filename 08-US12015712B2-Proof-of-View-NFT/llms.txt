@@ -1,0 +1,22 @@
+# Proof of View: United States patent US 12015712 B2, by Robert James Mark Hain (RJ Mark)
+
+> US 12015712 B2 is a United States patent by Robert James Mark Hain, or RJ Mark. Granted on 18 June 2024, it applies his Proof of View method to non-fungible tokens, better known as NFTs.
+
+Tokens are created, edited, sold and sometimes destroyed. For each of these moments the system writes a description, asks a network of verifiers for a hash, and stores that hash on a blockchain.
+
+## Key facts
+- Title: System and method for proof of view via blockchain
+- Number: US 12015712 B2
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Granted on 18 June 2024, United States Patent and Trademark Office
+
+## Pages
+- [What is US patent US 12015712 B2?](https://robertjamesmarkhainnft.com/): plain-English explanation
+- [How it works](https://robertjamesmarkhainnft.com/#how): the four steps
+- [Questions and answers](https://robertjamesmarkhainnft.com/#faq): ten short answers
+- [About the inventor](https://robertjamesmarkhainnft.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/us12015712b2/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/US12015712B2/en)

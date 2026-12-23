@@ -1,0 +1,22 @@
+# Proof of View: United States patent US 11139977 B2, by Robert James Mark Hain (RJ Mark)
+
+> US 11139977 B2 is Robert James Mark Hain’s second United States patent for Proof of View. It was granted on 5 October 2021, less than seven months after the first.
+
+RJ Mark kept the original method and added new material to it. This patent describes views that come through mobile apps, web apps, programming interfaces and streaming devices, and it gives each viewer a way to look up their own record.
+
+## Key facts
+- Title: System and method for proof of view via blockchain
+- Number: US 11139977 B2
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Granted on 5 October 2021, United States Patent and Trademark Office
+
+## Pages
+- [What is US patent US 11139977 B2?](https://rjmarkproofofviewusa.com/): plain-English explanation
+- [How it works](https://rjmarkproofofviewusa.com/#how): the four steps
+- [Questions and answers](https://rjmarkproofofviewusa.com/#faq): ten short answers
+- [About the inventor](https://rjmarkproofofviewusa.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/us11139977b2/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/US11139977B2/en)

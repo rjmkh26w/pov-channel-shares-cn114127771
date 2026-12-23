@@ -1,0 +1,22 @@
+# Proof of View: Korean patent KR 102776300 B1, by Robert James Mark Hain (RJ Mark)
+
+> KR 102776300 B1 is Robert James Mark Hain’s second South Korean patent for Proof of View. The Korean Intellectual Property Office granted it on 4 March 2025, and RJ Mark is the only inventor named on it.
+
+It turns from the channel to the content. Someone asks to sell a stake through a content market, the system values that stake from recorded data about the content, and buyers receive it under terms held in smart contracts.
+
+## Key facts
+- Title: Proof of View system and method through blockchain
+- Number: KR 102776300 B1
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Granted on 4 March 2025, Korean Intellectual Property Office
+
+## Pages
+- [What is Korean patent KR 102776300 B1?](https://rjmarkviewerstakes.com/): plain-English explanation
+- [How it works](https://rjmarkviewerstakes.com/#how): the four steps
+- [Questions and answers](https://rjmarkviewerstakes.com/#faq): ten short answers
+- [About the inventor](https://rjmarkviewerstakes.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/kr102776300b1/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/KR102776300B1/en)

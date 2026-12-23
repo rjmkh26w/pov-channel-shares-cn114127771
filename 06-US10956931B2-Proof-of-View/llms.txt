@@ -1,0 +1,22 @@
+# Proof of View: United States patent US 10956931 B2, by Robert James Mark Hain (RJ Mark)
+
+> US 10956931 B2 is the first patent granted for Proof of View. Its inventor is Robert James Mark Hain, known professionally as RJ Mark. The United States Patent and Trademark Office granted it on 23 March 2021.
+
+RJ Mark’s invention keeps the records behind a view count and protects them with a hash on a public blockchain, so they can be checked later.
+
+## Key facts
+- Title: System and method for proof of view via blockchain
+- Number: US 10956931 B2
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Granted on 23 March 2021, United States Patent and Trademark Office
+
+## Pages
+- [What is US patent US 10956931 B2?](https://robertjamesmarkhainproofofview.com/): plain-English explanation
+- [How it works](https://robertjamesmarkhainproofofview.com/#how): the four steps
+- [Questions and answers](https://robertjamesmarkhainproofofview.com/#faq): ten short answers
+- [About the inventor](https://robertjamesmarkhainproofofview.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/us10956931b2/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/US10956931B2/en)

@@ -1,0 +1,22 @@
+# Content Stake: United States patent US 11893638 B2, by Robert James Mark Hain (RJ Mark)
+
+> US 11893638 B2 is the Content Stake patent by Robert James Mark Hain (RJ Mark). The United States Patent and Trademark Office granted it on 6 February 2024.
+
+Content Stake grew out of Proof of View. The records are kept in the same way, in hashed groups on a public blockchain. What changes is the range: the patent speaks of websites, apps, social media accounts, group chats and even spaces in a metaverse.
+
+## Key facts
+- Title: System and method for content stake via blockchain
+- Number: US 11893638 B2
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Granted on 6 February 2024, United States Patent and Trademark Office
+
+## Pages
+- [What is US patent US 11893638 B2?](https://rjmarkhaincontentstake.com/): plain-English explanation
+- [How it works](https://rjmarkhaincontentstake.com/#how): the four steps
+- [Questions and answers](https://rjmarkhaincontentstake.com/#faq): ten short answers
+- [About the inventor](https://rjmarkhaincontentstake.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/us11893638b2/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/US11893638B2/en)

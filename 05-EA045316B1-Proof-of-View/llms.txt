@@ -1,0 +1,22 @@
+# Proof of View: Eurasian patent EA 045316 B1, by Robert James Mark Hain (RJ Mark)
+
+> EA 045316 B1 is the Eurasian patent for Proof of View, invented by Robert James Mark Hain (RJ Mark). It was granted on 15 November 2023 by the Eurasian Patent Office.
+
+Its focus is agreement. The patent gives a channel owner and a buyer recorded views to rely on and smart contracts that hold the terms, with no central organisation in the middle.
+
+## Key facts
+- Title: System and method for Proof of Viewing through blockchain
+- Number: EA 045316 B1
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Granted on 15 November 2023, Eurasian Patent Office
+
+## Pages
+- [What is Eurasian patent EA 045316 B1?](https://rjmarkhainproofofvieweurasia.com/): plain-English explanation
+- [How it works](https://rjmarkhainproofofvieweurasia.com/#how): the four steps
+- [Questions and answers](https://rjmarkhainproofofvieweurasia.com/#faq): ten short answers
+- [About the inventor](https://rjmarkhainproofofvieweurasia.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/ea045316b1/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/EA045316B1/en)
