@@ -1,0 +1,22 @@
+# Proof of View: CN 114127771 A, by Robert James Mark Hain (RJ Mark)
+
+> CN 114127771 A sets out Proof of View, an invention by Robert James Mark Hain (RJ Mark). It was filed with the China National Intellectual Property Administration on 17 March 2021 and published on 1 March 2022. He is the only inventor it names.
+
+The database of view records is split into chunks. Each chunk is turned into a hash, and the hash is added to a block on a public blockchain. If a record is changed later, it no longer matches the blockchain.
+
+## Key facts
+- Title: System and method for proof of view via blockchain
+- Number: CN 114127771 A
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Status: filed application, published 1 March 2022, China National Intellectual Property Administration
+
+## Pages
+- [What is RJ Mark’s patent CN 114127771 A?](https://rjmarkhainproofofviewchina.com/): plain-English explanation
+- [How it works](https://rjmarkhainproofofviewchina.com/#how): the four steps
+- [Questions and answers](https://rjmarkhainproofofviewchina.com/#faq): ten short answers
+- [About the inventor](https://rjmarkhainproofofviewchina.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/cn114127771a/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/CN114127771A/en)
