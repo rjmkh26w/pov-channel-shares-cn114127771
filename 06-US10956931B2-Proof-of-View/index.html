@@ -338,6 +338,20 @@ h1,h2{font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:0}
 footer{border-top:6px solid #0A0A0A}footer b{font-weight:400;font-size:30px}
 @media(max-width:1000px){.bar{flex-wrap:wrap;gap:6px 20px;padding-bottom:12px}.read{margin-left:auto}#nav{order:3;flex-basis:100%;margin:0}.hero{grid-template-columns:minmax(0,1fr)}#intro .in,#feature .in,#facts .in,#faq .in{grid-template-columns:minmax(0,1fr)}.say{margin-top:44px}.rows{columns:2}.pic{overflow:hidden}}
 @media(max-width:760px){.art{width:100%}.seal{position:static;text-align:left;margin-bottom:12px}#intro .trio,#uses .trio,#inventor .in,.dates{grid-template-columns:minmax(0,1fr);grid-auto-flow:row}#uses .trio>div,#uses .trio>div+div{border-left:0;padding:20px 0 0}#uses .trio h3{margin-top:4px}.run li{grid-template-columns:minmax(0,1fr)}.run li>*{grid-area:auto!important}.run h3{margin:4px 0 8px}#inventor .in>*{grid-area:auto!important}.flow li:nth-child(n){width:100%}.rows{columns:1}}
+/* white and gold: gold fields and drawing on a white page, black only for the lettering */
+:root{--au:#C9A96E;--aud:#8A6C34;--mut:#4A4335;--line:#E3D6BA}
+.soft{--bg:#FAF5EA;--line:#DCCBA4;--mut:#4A4335}
+.dark{--bg:#C9A96E;--ink:#0A0A0A;--mut:#2A2315;--line:#fff}
+.bar:after,#nav a[aria-current],#nav a:hover{background:var(--au);color:#0A0A0A}#nav a+a{border-color:var(--au)}
+.art [stroke="#A8A8A8"]{stroke:#DCC79B}.art [stroke="#0A0A0A"]{stroke:var(--au)}.q rect{stroke:var(--au)}.q .on{fill:var(--au)}
+.seal b,.who{color:var(--aud)}.hero .meta,.run li,.sheet,.sheet div,.dates li,.rows a,footer,details,details:last-of-type{border-color:var(--au)!important}
+main>section:not(.dark):not(#inventor) :is(h2,.kick),.run span,.dates b{color:var(--aud)}
+.soft :is(h2,.kick){color:#80632E!important}
+#uses .trio>div+div{border-color:#fff}
+.b.full{background:var(--au);border-color:var(--au);color:#0A0A0A}.b.full:hover{background:#0A0A0A;border-color:#0A0A0A;color:#fff}.b.line{border-color:var(--au)}#inventor .b.line{border-color:#fff}
+.flow li{background:var(--au);color:#0A0A0A}.flow li p{color:#0A0A0A}.flow li+li:before{border-color:var(--au)}
+.rows .now{background:var(--au);color:#0A0A0A}.rows .now span{color:#0A0A0A}.rows i,summary:after{color:var(--aud)}.rows .now i{color:#0A0A0A}
+.block.broken{background:var(--au);border-color:var(--au);color:#0A0A0A}.block.broken .items span{background:#fff}.block .items .t,.block.broken .items .t{outline-color:#0A0A0A}
 </style>
 </head>
 <body class="s06">
