@@ -1,0 +1,22 @@
+# Live Streaming: United Kingdom patent GB 2534465 B, by Robert James Mark Hain (RJ Mark)
+
+> GB 2534465 B is a United Kingdom patent for live streaming. Its inventor is Robert James Mark Hain, known professionally as RJ Mark, and the UK Intellectual Property Office granted it on 3 May 2017.
+
+Instead of sending one stream to a server farm to be re-encoded, RJ Mark’s system records and encodes the content where it is made. The encoded streams then go to a content delivery network that serves viewers.
+
+## Key facts
+- Title: System and method for live streaming of content
+- Number: GB 2534465 B
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Granted on 3 May 2017, UK Intellectual Property Office
+
+## Pages
+- [What is RJ Mark’s patent GB 2534465 B?](https://rjmarkhainlivestreaming.com/): plain-English explanation
+- [How it works](https://rjmarkhainlivestreaming.com/#how): the four steps
+- [Questions and answers](https://rjmarkhainlivestreaming.com/#faq): ten short answers
+- [About the inventor](https://rjmarkhainlivestreaming.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/gb2534465b/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/GB2534465B/en)

@@ -1,0 +1,22 @@
+# Proof of View: KR 10-2024-0024108 A, by Robert James Mark Hain (RJ Mark)
+
+> KR 10-2024-0024108 A sets out Proof of View for NFTs, an invention by Robert James Mark Hain (RJ Mark). It was filed on 13 May 2022 and published on 23 February 2024. He is the only inventor it names.
+
+If fraudulent activity is suspected, an entity such as a trusted institution can lock an NFT during an investigation. The facts and the Proof of View records can be reviewed to identify the original NFT.
+
+## Key facts
+- Title: System and method for proof of view via blockchain
+- Number: KR 10-2024-0024108 A
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Status: filed application, published 23 February 2024, Korean Intellectual Property Office
+
+## Pages
+- [What is RJ Mark’s patent KR 10-2024-0024108 A?](https://rjmarkhainnftkorea.com/): plain-English explanation
+- [How it works](https://rjmarkhainnftkorea.com/#how): the four steps
+- [Questions and answers](https://rjmarkhainnftkorea.com/#faq): ten short answers
+- [About the inventor](https://rjmarkhainnftkorea.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/kr20240024108a/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/KR20240024108A/en)

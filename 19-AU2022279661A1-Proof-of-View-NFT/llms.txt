@@ -1,0 +1,22 @@
+# Proof of View: AU 2022279661 A1, by Robert James Mark Hain (RJ Mark)
+
+> AU 2022279661 A1 sets out Proof of View for NFTs, an invention by Robert James Mark Hain (RJ Mark). It was filed on 13 May 2022 and published on 4 January 2024. He is the only inventor it names.
+
+The invention sets out how proposed details, such as the ownership of an NFT, are compared with the details already recorded. The user then receives the result.
+
+## Key facts
+- Title: System and method for proof of view via blockchain
+- Number: AU 2022279661 A1
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Status: filed application, published 4 January 2024, IP Australia
+
+## Pages
+- [What is RJ Mark’s patent AU 2022279661 A1?](https://rjmarknftaustralia.com/): plain-English explanation
+- [How it works](https://rjmarknftaustralia.com/#how): the four steps
+- [Questions and answers](https://rjmarknftaustralia.com/#faq): ten short answers
+- [About the inventor](https://rjmarknftaustralia.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/au2022279661a1/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/AU2022279661A1/en)

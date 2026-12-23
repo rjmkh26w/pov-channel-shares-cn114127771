@@ -1,0 +1,22 @@
+# Proof of View: CA 3137215 A1, by Robert James Mark Hain (RJ Mark)
+
+> CA 3137215 A1 sets out Proof of View, an invention by Robert James Mark Hain (RJ Mark). It was filed with the Canadian Intellectual Property Office on 17 March 2021 and published on 29 April 2021. He is the only inventor it names.
+
+To verify a view, the system checks that the viewer’s unique ID appears in both the stored view data and the block on the blockchain. If the ID is missing from the view data, the system can send an alert.
+
+## Key facts
+- Title: System and method for proof of view via blockchain
+- Number: CA 3137215 A1
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Status: filed application, published 29 April 2021, Canadian Intellectual Property Office
+
+## Pages
+- [What is RJ Mark’s patent CA 3137215 A1?](https://rjmarkhainproofofviewcanada.com/): plain-English explanation
+- [How it works](https://rjmarkhainproofofviewcanada.com/#how): the four steps
+- [Questions and answers](https://rjmarkhainproofofviewcanada.com/#faq): ten short answers
+- [About the inventor](https://rjmarkhainproofofviewcanada.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/ca3137215a1/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/CA3137215A1/en)

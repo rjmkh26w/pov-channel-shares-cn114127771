@@ -1,0 +1,22 @@
+# Proof of View: HK 40110359 A, by Robert James Mark Hain (RJ Mark)
+
+> HK 40110359 A sets out Proof of View for NFTs, an invention by Robert James Mark Hain (RJ Mark). It was filed on 13 May 2022 and published on 20 December 2024. He is the only inventor it names.
+
+One part of it is the secure vault. The Proof of View network keeps records of hashed NFT content, and the vault stores the actual content. A content hash is used to identify the content.
+
+## Key facts
+- Title: System and method for proof of view via blockchain
+- Number: HK 40110359 A
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Status: filed application, published 20 December 2024, Hong Kong Intellectual Property Department
+
+## Pages
+- [What is RJ Mark’s patent HK 40110359 A?](https://rjmarkhainnfthongkong.com/): plain-English explanation
+- [How it works](https://rjmarkhainnfthongkong.com/#how): the four steps
+- [Questions and answers](https://rjmarkhainnfthongkong.com/#faq): ten short answers
+- [About the inventor](https://rjmarkhainnfthongkong.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/hk40110359a/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/HK40110359A/en)

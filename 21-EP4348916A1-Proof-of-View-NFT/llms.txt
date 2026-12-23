@@ -1,0 +1,22 @@
+# Proof of View: EP 4348916 A1, by Robert James Mark Hain (RJ Mark)
+
+> EP 4348916 A1 sets out Proof of View for NFTs, an invention by Robert James Mark Hain (RJ Mark). It was filed on 13 May 2022 and published on 10 April 2024. He is the only inventor it names.
+
+The invention includes converter software for existing NFTs. The owner sends in an existing token, and a new one is created from its data. The old one can be burned, deleted or made invalid, so that no duplicates are made.
+
+## Key facts
+- Title: System and method for proof of view via blockchain
+- Number: EP 4348916 A1
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Status: filed application, published 10 April 2024, European Patent Office
+
+## Pages
+- [What is RJ Mark’s patent EP 4348916 A1?](https://rjmarkhainnfteurope.com/): plain-English explanation
+- [How it works](https://rjmarkhainnfteurope.com/#how): the four steps
+- [Questions and answers](https://rjmarkhainnfteurope.com/#faq): ten short answers
+- [About the inventor](https://rjmarkhainnfteurope.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/ep4348916a1/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/EP4348916A1/en)

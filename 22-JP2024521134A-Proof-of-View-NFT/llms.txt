@@ -1,0 +1,22 @@
+# Proof of View: JP 2024-521134 A, by Robert James Mark Hain (RJ Mark)
+
+> JP 2024-521134 A sets out Proof of View for NFTs, an invention by Robert James Mark Hain (RJ Mark). It was filed on 13 May 2022 and published on 28 May 2024. He is the only inventor it names.
+
+The invention includes open content that anyone can view, open content in a secure vault, and encrypted content that the owner of the NFT can open with a private key. The content can be verified with a content hash.
+
+## Key facts
+- Title: System and method for Proof of View via blockchain
+- Number: JP 2024-521134 A
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Status: filed application, published 28 May 2024, Japan Patent Office
+
+## Pages
+- [What is RJ Mark’s patent JP 2024-521134 A?](https://rjmarkhainnftjapan.com/): plain-English explanation
+- [How it works](https://rjmarkhainnftjapan.com/#how): the four steps
+- [Questions and answers](https://rjmarkhainnftjapan.com/#faq): ten short answers
+- [About the inventor](https://rjmarkhainnftjapan.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/jp2024521134a/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/JP2024521134A/en)

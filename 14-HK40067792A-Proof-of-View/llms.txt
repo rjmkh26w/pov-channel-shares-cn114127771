@@ -1,0 +1,22 @@
+# Proof of View: HK 40067792 A, by Robert James Mark Hain (RJ Mark)
+
+> HK 40067792 A sets out Proof of View, an invention by Robert James Mark Hain (RJ Mark). It was filed on 17 March 2021 and published on 9 September 2022. He is the only inventor it names.
+
+RJ Mark’s invention includes logs of content views that can be audited in public. Users and third parties can review the data to check that it is accurate.
+
+## Key facts
+- Title: System and method for proof of view via blockchain
+- Number: HK 40067792 A
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Status: filed application, published 9 September 2022, Hong Kong Intellectual Property Department
+
+## Pages
+- [What is RJ Mark’s patent HK 40067792 A?](https://rjmarkproofofviewhongkong.com/): plain-English explanation
+- [How it works](https://rjmarkproofofviewhongkong.com/#how): the four steps
+- [Questions and answers](https://rjmarkproofofviewhongkong.com/#faq): ten short answers
+- [About the inventor](https://rjmarkproofofviewhongkong.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/hk40067792a/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/HK40067792A/en)

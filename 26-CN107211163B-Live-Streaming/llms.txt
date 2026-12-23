@@ -1,0 +1,22 @@
+# Live Streaming: Chinese patent CN 107211163 B, by Robert James Mark Hain (RJ Mark)
+
+> CN 107211163 B is a Chinese patent for live streaming by Robert James Mark Hain (RJ Mark). It was granted on 18 December 2018 by the China National Intellectual Property Administration.
+
+RJ Mark’s system sends test data to the content delivery network. It measures the available bandwidth and the quality of the connection, and then chooses one or more bit rates that will not overload the connection.
+
+## Key facts
+- Title: System and method for live streaming of content
+- Number: CN 107211163 B
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Granted on 18 December 2018, China National Intellectual Property Administration
+
+## Pages
+- [What is RJ Mark’s patent CN 107211163 B?](https://rjmarklivestreamchina.com/): plain-English explanation
+- [How it works](https://rjmarklivestreamchina.com/#how): the four steps
+- [Questions and answers](https://rjmarklivestreamchina.com/#faq): ten short answers
+- [About the inventor](https://rjmarklivestreamchina.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/cn107211163b/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/CN107211163B/en)

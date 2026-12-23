@@ -1,0 +1,22 @@
+# Proof of View: CN 117678189 A, by Robert James Mark Hain (RJ Mark)
+
+> CN 117678189 A sets out Proof of View for NFTs, an invention by Robert James Mark Hain (RJ Mark). It was filed on 13 May 2022 and published on 8 March 2024. He is the only inventor it names.
+
+The NFT smart contract turns the data of an NFT into event metadata, which describes the event. The metadata goes to the Proof of View smart contract. The verifier network then makes a hash of the event and sends it back.
+
+## Key facts
+- Title: System and method for proof of view via blockchain
+- Number: CN 117678189 A
+- Inventor: Robert James Mark Hain, known as RJ Mark (only named inventor)
+- Status: filed application, published 8 March 2024, China National Intellectual Property Administration
+
+## Pages
+- [What is RJ Mark’s patent CN 117678189 A?](https://rjmarkhainnftchina.com/): plain-English explanation
+- [How it works](https://rjmarkhainnftchina.com/#how): the four steps
+- [Questions and answers](https://rjmarkhainnftchina.com/#faq): ten short answers
+- [About the inventor](https://rjmarkhainnftchina.com/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page](https://robertjamesmarkhain.com/patents/cn117678189a/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/CN117678189A/en)
